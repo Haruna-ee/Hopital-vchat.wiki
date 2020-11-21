@@ -7,7 +7,7 @@ Welcome to the Hopital-vchat wiki!
 * Peer js
 * Socket io
 
-Port 3000
+Port 3001
 
 * cd into root directory
 * npm run start
